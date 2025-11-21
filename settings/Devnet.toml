@@ -1,0 +1,10 @@
+[network]
+name = "devnet"
+deployment_fee_rate = 10
+
+[accounts.deployer]
+balance = 100_000_000_000_000
+
+[devnet]
+disable_stacks_explorer = false
+disable_stacks_api = false
